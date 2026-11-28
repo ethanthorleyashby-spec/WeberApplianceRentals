@@ -60,7 +60,7 @@ const ES = {
   "faq.q4": "¿Cómo cancelo?",
   "faq.a4": "Avísanos con 4 semanas de anticipación por texto o correo. Sigues pagando hasta que termine el aviso, y luego recogemos las máquinas. Si necesitas que las recojamos con menos de 4 semanas de aviso, hay un cargo de $50.",
   "faq.q5": "¿Qué pasa si falla el pago con mi tarjeta?",
-  "faq.a5": "Volvemos a intentar el cobro automáticamente y te mandamos un correo. Si el pago sigue sin hacerse 2 semanas después de la fecha, se cobra un cargo por atraso de $20 y podemos recoger las máquinas.",
+  "faq.a5": "Volvemos a intentar el cobro automáticamente y te mandamos un correo. Si la renta sigue sin pagarse 7 días después de la fecha, se cobra un cargo por atraso de $20. Después de 14 días, podemos recoger las máquinas.",
   "faq.q6": "¿Hay depósito o cargo por entrega?",
   "faq.a6": "No. La entrega y la instalación son gratis.",
   "faq.q7": "Me voy a mudar. ¿Puedo llevarme las máquinas?",
