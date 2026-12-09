@@ -92,6 +92,20 @@ section .sub { text-align: center; color: var(--ink-soft); margin: 0 auto 30px; 
 .step h3 { margin: 0 0 6px; font-size: 18px; }
 .step p { margin: 0; color: var(--ink-soft); font-size: 16px; }
 
+/* Reviews (real customer texts) */
+.reviews { columns: 3 300px; column-gap: 18px; }
+.review {
+  break-inside: avoid; margin: 0 0 18px; background: var(--card);
+  border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  box-shadow: 0 6px 18px rgba(23,50,77,.06);
+}
+.review .shot { background: #121417; padding: 14px 12px; }
+.review .shot img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.review figcaption { padding: 12px 16px 14px; }
+.review .tr { margin: 0 0 4px; font-size: 15px; font-style: italic; color: var(--ink); }
+.review .tr:empty { display: none; }
+.review .who { margin: 0; font-size: 14px; font-weight: 700; color: var(--ink-soft); }
+
 /* Area */
 .area { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; text-align: center; }
 .area p { margin: 6px 0 0; color: var(--ink-soft); }
