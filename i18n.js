@@ -46,6 +46,21 @@ const ES = {
   "how.s3t": "Lava tu ropa",
   "how.s3": "Tu tarjeta se cobra automáticamente según tu plan. Si algo se descompone, mándanos un texto y nos encargamos.",
 
+  "rev.title": "Lo que dicen nuestros clientes",
+  "rev.sub": "Mensajes reales de nuestros clientes. Ocultamos nombres y números para proteger su privacidad.",
+  "rev.warnerTr": "",
+  "rev.warnerWho": "Cliente en Ogden · el día después de la entrega",
+  "rev.kaylaTr": "“¡Gracias por ser tan comprensivo! Eres realmente increíble.”",
+  "rev.kaylaWho": "Cliente en Tremonton",
+  "rev.katherineTr": "",
+  "rev.katherineWho": "Cliente, después de un arreglo rápido de la secadora",
+  "rev.ronaldTr": "“Sí, muy bien, gracias. Gracias también por el recordatorio.” · “¿Son $50 otra vez?” “Sí, correcto.”",
+  "rev.ronaldWho": "Familiar que paga los $50 mensuales de un cliente",
+  "rev.johnTr": "“Muchas gracias, Ethan. Dios te bendiga.”",
+  "rev.johnWho": "Cliente en Clearfield",
+  "rev.kayla2Tr": "“¡Acabo de mandar el resto del pago de este mes! Solo quería darte las gracias otra vez.”",
+  "rev.kayla2Who": "Cliente en Tremonton",
+
   "area.title": "Dónde entregamos",
   "area.body": "A cualquier lugar a más o menos una hora de Weber State University en Ogden. ¿No sabes si estás en el área? Mándanos un texto con tu ciudad.",
 
