@@ -51,7 +51,6 @@ const ES = {
   "pho.sub": "Estas son nuestras propias fotos de juegos que hemos entregado e instalado en Ogden.",
   "pho.ownerT": "Hola, soy Ethan.",
   "pho.owner": "Soy el dueño de Weber Appliance Rentals aquí en Ogden. Cuando mandas un mensaje a nuestro número, hablas con una persona real de aquí, no con un centro de llamadas.",
-  "pho.c1": "Juego de carga frontal instalado y listo para usar",
   "pho.c2": "Juego de carga superior entregado e instalado",
   "pho.c3": "Juego de carga frontal instalado en un cuarto de lavado",
   "pho.c4": "Lavadora y secadora instaladas en un clóset de lavado",
