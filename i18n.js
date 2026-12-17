@@ -55,8 +55,6 @@ const ES = {
   "pho.c3": "Juego de carga frontal instalado en un cuarto de lavado",
   "pho.c4": "Lavadora y secadora instaladas en un clóset de lavado",
   "pho.c5": "En la camioneta y en camino",
-  "pho.c6": "Juego de carga frontal listo para entregar",
-  "pho.c7": "Juego de carga superior listo para entregar",
   "pho.c8": "Preparando un juego para entregar",
   "pho.c9": "Nuestra camioneta de entregas",
   "pho.c10": "Otro juego instalado y listo",
