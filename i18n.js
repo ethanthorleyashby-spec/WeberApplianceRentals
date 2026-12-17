@@ -121,7 +121,12 @@ function setLang(lang) {
 
 document.addEventListener("DOMContentLoaded", () => {
   let lang = null;
-  try { lang = localStorage.getItem(LANG_KEY); } catch (e) {}
+  // A link like ?lang=en or ?lang=es (used by the flyer QR codes) picks the language.
+  try {
+    const fromUrl = (new URLSearchParams(window.location.search).get("lang") || "").toLowerCase();
+    if (fromUrl === "en" || fromUrl === "es") lang = fromUrl;
+  } catch (e) {}
+  if (!lang) { try { lang = localStorage.getItem(LANG_KEY); } catch (e) {} }
   if (!lang) lang = (navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en";
   setLang(lang);
   document.querySelectorAll("[data-lang-toggle]").forEach(btn =>
