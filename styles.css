@@ -111,10 +111,17 @@ section .sub { text-align: center; color: var(--ink-soft); margin: 0 auto 30px; 
 .owner img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex: none; }
 .owner h3 { margin: 0 0 4px; font-size: 20px; }
 .owner p { margin: 0; color: var(--ink-soft); }
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
-.gallery figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 6px 18px rgba(23,50,77,.06); }
-.gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-.gallery figcaption { padding: 10px 14px 12px; font-size: 15px; font-weight: 700; color: var(--ink-soft); }
+.carousel { position: relative; max-width: 820px; margin: 0 auto; }
+.carousel .track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: var(--radius); scrollbar-width: none; box-shadow: 0 6px 18px rgba(23,50,77,.10); background: var(--card); }
+.carousel .track::-webkit-scrollbar { display: none; }
+.carousel .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+.carousel .slide img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.carousel figcaption { padding: 12px 16px 14px; font-weight: 700; color: var(--ink-soft); text-align: center; border-top: 1px solid var(--line); }
+.carousel .nav { position: absolute; top: calc(50% - 46px); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: var(--ink); font-size: 30px; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+.carousel .prev { left: 10px; } .carousel .next { right: 10px; }
+.carousel .dots { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.carousel .dots button { width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; }
+.carousel .dots button.on { background: var(--brand); }
 @media (max-width: 560px) { .owner { flex-direction: column; text-align: center; } }
 
 /* Area */

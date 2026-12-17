@@ -119,13 +119,24 @@
           <p data-i18n="pho.owner">I own and run Weber Appliance Rentals here in Ogden. When you text our number, you're talking to a real local person, not a call center.</p>
         </div>
       </div>
-      <div class="gallery">
-        <figure><img src="images/deliveries/installed-frontload.jpg" width="900" height="675" loading="lazy" alt="Front-load washer and dryer installed in a renter's laundry room"><figcaption data-i18n="pho.c1">Front-load set installed in a laundry room</figcaption></figure>
-        <figure><img src="images/deliveries/basement-set.jpg" width="900" height="675" loading="lazy" alt="Ethan with a washer and dryer set"><figcaption data-i18n="pho.c2">Another set ready for its new home</figcaption></figure>
-        <figure><img src="images/deliveries/topload-ready.jpg" width="900" height="675" loading="lazy" alt="Top-load washer and dryer ready for delivery"><figcaption data-i18n="pho.c3">Top-load set ready for delivery</figcaption></figure>
-        <figure><img src="images/deliveries/frontload-ready.jpg" width="900" height="675" loading="lazy" alt="Front-load washer and dryer ready for delivery"><figcaption data-i18n="pho.c4">Front-load set ready for delivery</figcaption></figure>
-        <figure><img src="images/deliveries/ethan-garage.jpg" width="900" height="675" loading="lazy" alt="Ethan with a washer and dryer set in the garage"><figcaption data-i18n="pho.c5">Getting a set ready to go</figcaption></figure>
-        <figure><img src="images/deliveries/garage-inventory.jpg" width="900" height="675" loading="lazy" alt="Washer and dryer with a hand truck, ready to load"><figcaption data-i18n="pho.c6">Machines ready in our garage</figcaption></figure>
+      <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Delivery photos">
+        <div class="track">
+          <figure class="slide"><img src="images/deliveries/lg-frontload.jpg" width="1200" height="900" alt="Ethan giving a thumbs up next to a front-load washer and dryer he installed"><figcaption data-i18n="pho.c1">Front-load set hooked up and ready to use</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/denim-install.jpg" width="1200" height="900" loading="lazy" alt="Ethan next to a top-load washer and dryer set he just installed"><figcaption data-i18n="pho.c2">Top-load set delivered and installed</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/installed-frontload.jpg" width="1200" height="900" loading="lazy" alt="Front-load washer and dryer installed in a renter's laundry room"><figcaption data-i18n="pho.c3">Front-load set installed in a laundry room</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/closet-set.jpg" width="1200" height="900" loading="lazy" alt="Ethan next to a washer and dryer in a laundry closet"><figcaption data-i18n="pho.c4">Washer and dryer set up in a laundry closet</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/truck-loaded.jpg" width="1200" height="900" loading="lazy" alt="Washer and dryer loaded in the back of a red pickup truck"><figcaption data-i18n="pho.c5">Loaded in the truck and on the way</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/frontload-ready.jpg" width="1200" height="900" loading="lazy" alt="Front-load washer and dryer ready for delivery"><figcaption data-i18n="pho.c6">Front-load set ready for delivery</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/topload-ready.jpg" width="1200" height="900" loading="lazy" alt="Top-load washer and dryer ready for delivery"><figcaption data-i18n="pho.c7">Top-load set ready for delivery</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/ethan-garage.jpg" width="1200" height="900" loading="lazy" alt="Ethan with a washer and dryer set in the garage"><figcaption data-i18n="pho.c8">Getting a set ready to go</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/truck-selfie.jpg" width="1200" height="900" loading="lazy" alt="Ethan giving a thumbs up next to the red delivery truck"><figcaption data-i18n="pho.c9">Our delivery truck</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/roper-set.jpg" width="1200" height="900" loading="lazy" alt="Ethan next to a washer and dryer set he hooked up"><figcaption data-i18n="pho.c10">Another set hooked up and ready</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/basement-set.jpg" width="1200" height="900" loading="lazy" alt="Ethan with a washer and dryer set"><figcaption data-i18n="pho.c11">Another set ready for its new home</figcaption></figure>
+          <figure class="slide"><img src="images/deliveries/garage-inventory.jpg" width="1200" height="900" loading="lazy" alt="Washer and dryer with a hand truck in the garage"><figcaption data-i18n="pho.c12">Machines ready in our garage</figcaption></figure>
+        </div>
+        <button class="nav prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <button class="nav next" type="button" aria-label="Next photo">&#8250;</button>
+        <div class="dots"></div>
       </div>
     </div>
   </section>
@@ -224,5 +235,25 @@
   </div>
 </footer>
 
+<script>
+document.querySelectorAll("[data-carousel]").forEach(function (car) {
+  var track = car.querySelector(".track"), slides = track.children, dots = car.querySelector(".dots");
+  var i = 0, timer = null, reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  for (var k = 0; k < slides.length; k++) {
+    var d = document.createElement("button"); d.type = "button"; d.setAttribute("aria-label", "Photo " + (k + 1));
+    d.addEventListener("click", (function (n) { return function () { go(n); restart(); }; })(k)); dots.appendChild(d);
+  }
+  function mark() { for (var k = 0; k < dots.children.length; k++) dots.children[k].classList.toggle("on", k === i); }
+  function go(n) { i = (n + slides.length) % slides.length; track.scrollTo({ left: slides[i].offsetLeft, behavior: reduce ? "auto" : "smooth" }); mark(); }
+  function stop() { clearInterval(timer); timer = null; }
+  function restart() { stop(); if (!reduce) timer = setInterval(function () { if (!document.hidden) go(i + 1); }, 5000); }
+  car.querySelector(".prev").addEventListener("click", function () { go(i - 1); restart(); });
+  car.querySelector(".next").addEventListener("click", function () { go(i + 1); restart(); });
+  track.addEventListener("scroll", function () { var n = Math.round(track.scrollLeft / track.clientWidth); if (n !== i) { i = n; mark(); } }, { passive: true });
+  car.addEventListener("mouseenter", stop); car.addEventListener("mouseleave", restart);
+  track.addEventListener("touchstart", stop, { passive: true }); track.addEventListener("touchend", restart);
+  mark(); restart();
+});
+</script>
 </body>
 </html>
