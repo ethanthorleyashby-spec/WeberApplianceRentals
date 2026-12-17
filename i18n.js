@@ -9,6 +9,7 @@ const ES = {
   "meta.title": "Weber Appliance Rentals | Renta de lavadoras y secadoras cerca de Ogden",
 
   "hero.title": "Lava en casa,<br><span>sin comprar las máquinas.</span>",
+  "hero.photo": "Ethan, dueño &middot; Ogden, UT",
   "hero.lead": "Te llevamos e instalamos una lavadora y secadora. Pagas un precio mensual sencillo, y si una máquina deja de funcionar, la reparamos o la cambiamos.",
   "hero.cta": "Ver planes y registrarse",
   "hero.switch": "¿Ya rentas con nosotros? Activa el pago automático",
